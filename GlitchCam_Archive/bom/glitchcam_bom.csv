@@ -1,0 +1,18 @@
+#,Part,Qty,Vendor / part no.,Approx. unit cost (USD),Dimensions,Role / notes
+1,Adafruit Feather ESP32-S3 4MB Flash 2MB PSRAM,1,Adafruit #5477,17.50,52.3 x 22.8 x 7 mm,Microcontroller; runs CircuitPython; JST battery port with built-in LiPo charger
+2,Adafruit OV5640 camera breakout (5MP),1,Adafruit (OV5640 breakout),15.00,approx. 25 x 25 mm board,Image sensor; 8-bit parallel data + I2C control
+3,Adafruit 1.54in 240x240 ST7789 TFT with microSD,1,Adafruit #3787,17.50,approx. 39 x 33 mm board; 1.54in screen,Live preview and messages (microSD unused: MISO is taken by camera D8)
+4,PKCELL ICR18650 2200mAh 3.7V Li-ion with JST-PH,1,Adafruit #1781,9.95,18 x 69 mm cell,Power; charges over USB through the Feather
+5,SchmartBoard Pi-Zero prototyping HAT (isolated holes),1,SchmartBoard,9.00,65 x 30 mm,Carrier board for the Feather
+6,SchmartBoard Pi-Zero prototyping HAT (split strips),1,SchmartBoard,9.00,65 x 30 mm,Carrier for the camera socket (socket straddles the center gap)
+7,Generic perfboard (plain holes),1,Generic,2.00,cut to approx. 65 x 40 mm,Carrier for the screen and buttons
+8,Tactile push buttons (1 large 12 mm + 2 small 6 mm),3,Generic,0.25,6 x 6 mm / 12 x 12 mm,Shutter (D13); Mode and On/Off (both D6: tap vs. hold)
+9,Female header strips (2.54 mm),2,Generic,1.00,cut to length,Removable sockets for the camera and screen
+10,Male header pins (2.54 mm),1,Generic,1.00,cut to length,Feather / breakout headers
+11,22-26 AWG solid hook-up wire (assorted colors),1 set,Generic,5.00,approx. 3 m used,Point-to-point wiring between boards
+12,Clear acrylic grid ruler (PICAS grid),1,Found / stationery,0-4.00,measure thickness,Hand-cut into two side panels
+13,Glue (super glue / E6000),1,Generic,4.00,-,Attaches side panels to board stack
+14,Yellow electrical / masking tape,1,Generic,2.00,-,Holds the battery to the side of the camera
+15,Solder (rosin core) ,1,Generic,shop supply,-,All electrical joints
+,,,,,,
+,ESTIMATED TOTAL (approx.),,,~98,,Costs are approximate list prices: update with your receipts
